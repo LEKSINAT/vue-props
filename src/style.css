@@ -1,0 +1,401 @@
+:root {
+  color: #172033;
+  background: #eef3ff;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+.dashboard-shell {
+  min-height: 100vh;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem clamp(1rem, 4vw, 4rem);
+  background: rgba(255, 255, 255, 0.86);
+  border-bottom: 1px solid rgba(99, 116, 152, 0.16);
+  backdrop-filter: blur(18px);
+}
+
+.brand,
+.header-actions,
+.course-meta,
+.assignment-card,
+.activity-item {
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  gap: 0.65rem;
+  color: #1f4fd8;
+  font-weight: 800;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2.45rem;
+  height: 2.45rem;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #4776ff, #7c3aed);
+  border-radius: 0.9rem;
+  box-shadow: 0 12px 28px rgba(71, 118, 255, 0.28);
+}
+
+.app-header h1 {
+  color: #23304d;
+  font-size: clamp(1.1rem, 2vw, 1.55rem);
+  text-align: center;
+}
+
+.header-actions {
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.icon-button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  background: #eef3ff;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.student-chip {
+  padding: 0.55rem 0.85rem;
+  color: #25406f;
+  background: #f4f7ff;
+  border: 1px solid rgba(71, 118, 255, 0.16);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.dashboard {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 2rem auto;
+}
+
+.course-card,
+.panel,
+.stat-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(99, 116, 152, 0.13);
+  box-shadow: 0 18px 55px rgba(43, 64, 113, 0.1);
+}
+
+.course-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.25rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: 1.7rem;
+}
+
+.eyebrow {
+  color: #637498;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.course-card h2,
+.section-heading h2,
+.profile-card h2 {
+  margin-top: 0.25rem;
+  color: #14213d;
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+}
+
+.course-meta {
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  color: #445575;
+  font-weight: 700;
+}
+
+.separator {
+  color: #a7b2c8;
+}
+
+.progress-track {
+  grid-column: 1 / -1;
+  height: 0.85rem;
+  overflow: hidden;
+  background: #dfe7fb;
+  border-radius: 999px;
+}
+
+.progress-fill {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #4776ff, #29c7ac);
+  border-radius: inherit;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 1.2rem 0;
+}
+
+.stat-card {
+  display: flex;
+  gap: 0.9rem;
+  min-width: 0;
+  padding: 1.2rem;
+  border-radius: 1.3rem;
+}
+
+.stat-icon {
+  font-size: 1.85rem;
+}
+
+.stat-card h3 {
+  color: #637498;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.stat-card p {
+  color: #172033;
+  font-size: 1.45rem;
+  font-weight: 900;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.2fr 1.1fr;
+  gap: 1.2rem;
+}
+
+.panel {
+  padding: 1.35rem;
+  border-radius: 1.5rem;
+}
+
+.profile-card {
+  text-align: center;
+}
+
+.profile-card img {
+  width: 8.5rem;
+  height: 8.5rem;
+  margin: 0 auto 1rem;
+  object-fit: cover;
+  border: 0.45rem solid #eef3ff;
+  border-radius: 50%;
+}
+
+.profile-card > p {
+  color: #637498;
+}
+
+.profile-details {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+}
+
+.profile-details div {
+  padding: 0.85rem;
+  background: #f4f7ff;
+  border-radius: 1rem;
+  text-align: left;
+}
+
+.profile-details dt {
+  color: #637498;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.profile-details dd {
+  margin: 0.2rem 0 0;
+  color: #23304d;
+  font-weight: 800;
+}
+
+.section-heading {
+  margin-bottom: 1rem;
+}
+
+.stack,
+.timeline {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.assignment-card {
+  gap: 0.9rem;
+  padding: 1rem;
+  background: #f8faff;
+  border: 1px solid #e4ebfb;
+  border-radius: 1.1rem;
+}
+
+.assignment-card div {
+  flex: 1;
+}
+
+.assignment-icon {
+  display: grid;
+  width: 2.35rem;
+  height: 2.35rem;
+  place-items: center;
+  border-radius: 0.85rem;
+  font-weight: 900;
+}
+
+.assignment-card.completed .assignment-icon {
+  color: #0f8f63;
+  background: #dff8ec;
+}
+
+.assignment-card.pending .assignment-icon {
+  color: #b86a00;
+  background: #fff0d6;
+}
+
+.assignment-card h3,
+.activity-item h3 {
+  color: #23304d;
+  font-size: 1rem;
+}
+
+.assignment-card p,
+.activity-item p {
+  color: #637498;
+  font-size: 0.92rem;
+}
+
+.assignment-card strong {
+  padding: 0.4rem 0.65rem;
+  color: #25406f;
+  background: #eef3ff;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.activity-item {
+  gap: 0.8rem;
+  padding: 1rem;
+  background: #f8faff;
+  border-radius: 1.1rem;
+}
+
+.activity-item span {
+  font-size: 1.2rem;
+}
+
+.app-footer {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto 2rem;
+  color: #637498;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-card {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-header {
+    grid-template-columns: 1fr auto;
+    gap: 0.75rem;
+  }
+
+  .app-header h1 {
+    display: none;
+  }
+
+  .student-chip {
+    display: none;
+  }
+
+  .dashboard {
+    width: min(100% - 1rem, 1180px);
+    margin-top: 1rem;
+  }
+
+  .course-card,
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-meta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .separator {
+    display: none;
+  }
+
+  .stats-grid {
+    display: flex;
+    margin-inline: -0.5rem;
+    padding: 0 0.5rem 0.4rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .stat-card {
+    min-width: 13.5rem;
+    scroll-snap-align: start;
+  }
+}
